@@ -104,6 +104,29 @@ class ShadowrocketConfigTests(unittest.TestCase):
                 self.assertEqual(self.domain_policy(domain), "PROXY")
         self.assertEqual(self.domain_policy("www.bing.com"), "DIRECT")
 
+    def test_china_ecommerce_direct_before_gfwlist(self):
+        ecommerce_rule = (
+            "RULE-SET,https://raw.githubusercontent.com/ZureTz/ACL4SSR/master/"
+            "Clash/Ruleset/ChinaEcommerce.list,DIRECT"
+        )
+        gfw_rule = (
+            "RULE-SET,https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/"
+            "Clash/ProxyGFWlist.list,PROXY"
+        )
+        self.assertLess(self.rules.index(ecommerce_rule), self.rules.index(gfw_rule))
+
+        for domain in ("www.tmall.hk", "www.jd.hk", "img.pddpic.com", "pddugc.com",
+                       "pinduoduo.net", "h5.m.goofish.com", "www.cainiao.com",
+                       "www.fliggy.com", "www.freshippo.com", "www.jingdong.com",
+                       "app.dewu.com", "cdn.poizon.com"):
+            with self.subTest(domain=domain):
+                self.assertEqual(self.domain_policy(domain), "DIRECT")
+
+        self.assertEqual(self.domain_policy("example.hk"), "PROXY")
+        for domain in ("ai.m.taobao.com", "fourier.taobao.com", "ad.duapps.com"):
+            with self.subTest(domain=domain):
+                self.assertEqual(self.domain_policy(domain), "REJECT")
+
     def test_apns_ip_and_no_resolve(self):
         self.assertIn("bypass-system = false", self.content)
         for address in ("17.249.0.1", "2620:149:a44::1"):

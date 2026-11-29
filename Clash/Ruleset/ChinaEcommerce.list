@@ -1,0 +1,37 @@
+# 内容：国内电商补充与跨境直连例外
+# 数量：24条
+# 应在广告/隐私拦截规则之后、ProxyGFWlist（含 DOMAIN-SUFFIX,hk）之前匹配。
+
+# 天猫国际与京东国际：避免被 ProxyGFWlist 的 DOMAIN-SUFFIX,hk 抢先代理
+DOMAIN-SUFFIX,jd.hk
+DOMAIN-SUFFIX,tmall.hk
+
+# 拼多多静态资源、多媒体与网关补充（ChinaDomain 仅含 pinduoduo.com / yangkeduo.com）
+DOMAIN-SUFFIX,pddcdn.com
+DOMAIN-SUFFIX,pddpic.com
+DOMAIN-SUFFIX,pddugc.com
+DOMAIN-SUFFIX,pinduoduo.net
+
+# 阿里系电商与生活服务补充（闲鱼、菜鸟、飞猪、盒马、淘票票、口碑）
+DOMAIN-SUFFIX,cainiao-inc.com
+DOMAIN-SUFFIX,cainiao.com
+DOMAIN-SUFFIX,feizhu.com
+DOMAIN-SUFFIX,fliggy.com
+DOMAIN-SUFFIX,freshippo.com
+DOMAIN-SUFFIX,goofish.com
+DOMAIN-SUFFIX,hemaos.com
+DOMAIN-SUFFIX,idlefish.com
+DOMAIN-SUFFIX,koubei.com
+DOMAIN-SUFFIX,taopiaopiao.com
+DOMAIN-SUFFIX,xianyu.mobi
+
+# 京东补充
+DOMAIN-SUFFIX,jdcache.com
+DOMAIN-SUFFIX,jingdong.com
+
+# 得物（毒）与静态资源 CDN
+DOMAIN-SUFFIX,dewu.com
+DOMAIN-SUFFIX,dewu.net
+DOMAIN-SUFFIX,duapp.com
+DOMAIN-SUFFIX,poizon.com
+DOMAIN-SUFFIX,shizhuang-inc.com
