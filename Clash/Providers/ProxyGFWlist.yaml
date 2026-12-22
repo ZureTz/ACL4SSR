@@ -133,6 +133,7 @@ payload:
   - DOMAIN-SUFFIX,agro.hk
   - DOMAIN-SUFFIX,ai.dev
   - DOMAIN-SUFFIX,ai.studio
+  - DOMAIN-SUFFIX,aicu.cc
   - DOMAIN-SUFFIX,aidc.com.tw
   - DOMAIN-SUFFIX,aihub.top
   - DOMAIN-SUFFIX,aiosearch.com
@@ -545,6 +546,7 @@ payload:
   - DOMAIN-SUFFIX,businessinsider.com
   - DOMAIN-SUFFIX,businesstoday.com.tw
   - DOMAIN-SUFFIX,busu.org
+  - DOMAIN-SUFFIX,buygpt.pro
   - DOMAIN-SUFFIX,buzzorange.com
   - DOMAIN-SUFFIX,buzzsprout.com
   - DOMAIN-SUFFIX,bvpn.com
@@ -790,6 +792,7 @@ payload:
   - DOMAIN-SUFFIX,codeskulptor.org
   - DOMAIN-SUFFIX,cofacts.tw
   - DOMAIN-SUFFIX,coffeemanga.to
+  - DOMAIN-SUFFIX,cohere.com
   - DOMAIN-SUFFIX,coinbase.com
   - DOMAIN-SUFFIX,coinbene.com
   - DOMAIN-SUFFIX,coinex.com
@@ -900,6 +903,7 @@ payload:
   - DOMAIN-SUFFIX,daliulian.org
   - DOMAIN-SUFFIX,danbooru.donmai.us
   - DOMAIN-SUFFIX,danke4china.net
+  - DOMAIN-SUFFIX,danmakus.com
   - DOMAIN-SUFFIX,darmau.co
   - DOMAIN-SUFFIX,darpa.mil
   - DOMAIN-SUFFIX,darrenliuwei.com
@@ -1073,6 +1077,7 @@ payload:
   - DOMAIN-SUFFIX,eevpn.com
   - DOMAIN-SUFFIX,efksoft.com
   - DOMAIN-SUFFIX,efukt.com
+  - DOMAIN-SUFFIX,ehgt.org
   - DOMAIN-SUFFIX,eic-av.com
   - DOMAIN-SUFFIX,eireinikotaerukai.com
   - DOMAIN-SUFFIX,eksisozluk.com
@@ -2090,6 +2095,7 @@ payload:
   - DOMAIN-SUFFIX,itemfix.com
   - DOMAIN-SUFFIX,itiger.com
   - DOMAIN-SUFFIX,itigerup.com
+  - DOMAIN-SUFFIX,itsacg.com
   - DOMAIN-SUFFIX,itshidden.com
   - DOMAIN-SUFFIX,itweet.net
   - DOMAIN-SUFFIX,iuhrdf.org
@@ -2506,6 +2512,7 @@ payload:
   - DOMAIN-SUFFIX,mobatek.net
   - DOMAIN-SUFFIX,mobile01.com
   - DOMAIN-SUFFIX,mobileways.de
+  - DOMAIN-SUFFIX,mobilism.org
   - DOMAIN-SUFFIX,moby.to
   - DOMAIN-SUFFIX,mod.io
   - DOMAIN-SUFFIX,modernchinastudies.org
@@ -2659,6 +2666,7 @@ payload:
   - DOMAIN-SUFFIX,nfscofficial.com
   - DOMAIN-SUFFIX,nftstorage.link
   - DOMAIN-SUFFIX,nga.mil
+  - DOMAIN-SUFFIX,nhentai.com
   - DOMAIN-SUFFIX,nhentai.net
   - DOMAIN-SUFFIX,nic.cz.cc
   - DOMAIN-SUFFIX,nic.gov
@@ -3033,6 +3041,7 @@ payload:
   - DOMAIN-SUFFIX,pximg.net
   - DOMAIN-SUFFIX,python.com.tw
   - DOMAIN-SUFFIX,qbittorrent.org
+  - DOMAIN-SUFFIX,qgcmz.com
   - DOMAIN-SUFFIX,qgirl.com.tw
   - DOMAIN-SUFFIX,qi-gong.me
   - DOMAIN-SUFFIX,qianbai.tw
@@ -3368,6 +3377,7 @@ payload:
   - DOMAIN-SUFFIX,southnews.com.tw
   - DOMAIN-SUFFIX,southpark.cc.com
   - DOMAIN-SUFFIX,sowers.org.hk
+  - DOMAIN-SUFFIX,spacedesk.net
   - DOMAIN-SUFFIX,spaceforce.mil
   - DOMAIN-SUFFIX,spaces.hightail.com
   - DOMAIN-SUFFIX,spacex.com
@@ -4041,6 +4051,7 @@ payload:
   - DOMAIN-SUFFIX,w-pool.com
   - DOMAIN-SUFFIX,w3s.link
   - DOMAIN-SUFFIX,waffle1999.com
+  - DOMAIN-SUFFIX,waifulabs.com
   - DOMAIN-SUFFIX,wainao.me
   - DOMAIN-SUFFIX,walletconnect.com
   - DOMAIN-SUFFIX,walletconnect.org
@@ -4259,6 +4270,7 @@ payload:
   - DOMAIN-SUFFIX,xn--noss43i.com
   - DOMAIN-SUFFIX,xn--oiq.cc
   - DOMAIN-SUFFIX,xn--p8j9a0d9c9a.xn--q9jyb4c
+  - DOMAIN-SUFFIX,xn--tiq30f9x7a5ym3tz.com
   - DOMAIN-SUFFIX,xn--u2u927b.com
   - DOMAIN-SUFFIX,xn--vuqv2cf7wzyig79c.com
   - DOMAIN-SUFFIX,xnpool.com
