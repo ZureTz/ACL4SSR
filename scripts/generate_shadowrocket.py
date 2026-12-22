@@ -33,6 +33,7 @@ POLICIES = {
     "📺 哔哩哔哩": "DIRECT",
     "🌏 国内媒体": "DIRECT",
     "🌍 国外媒体": "PROXY",
+    "📚 E-Hentai": "PROXY",
     "🚀 节点选择": "PROXY",
     "🐟 漏网之鱼": "PROXY",
 }

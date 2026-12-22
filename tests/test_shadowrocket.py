@@ -127,6 +127,24 @@ class ShadowrocketConfigTests(unittest.TestCase):
             with self.subTest(domain=domain):
                 self.assertEqual(self.domain_policy(domain), "REJECT")
 
+    def test_ehentai_routing_before_gfwlist(self):
+        ehentai_rule = (
+            "RULE-SET,https://raw.githubusercontent.com/ZureTz/ACL4SSR/master/"
+            "Clash/Ruleset/EHGallery.list,PROXY"
+        )
+        gfw_rule = (
+            "RULE-SET,https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/"
+            "Clash/ProxyGFWlist.list,PROXY"
+        )
+        self.assertLess(self.rules.index(ehentai_rule), self.rules.index(gfw_rule))
+
+        for domain in ("e-hentai.org", "forums.e-hentai.org", "exhentai.org",
+                       "s.exhentai.org", "ehgt.org", "ul.ehgt.org",
+                       "hath.network", "1-2-3-4.hath.network", "ehwiki.org",
+                       "hentaiverse.org", "ehtracker.org", "hentaiathome.net"):
+            with self.subTest(domain=domain):
+                self.assertEqual(self.domain_policy(domain), "PROXY")
+
     def test_apns_ip_and_no_resolve(self):
         self.assertIn("bypass-system = false", self.content)
         for address in ("17.249.0.1", "2620:149:a44::1"):
