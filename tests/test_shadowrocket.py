@@ -63,6 +63,56 @@ class ShadowrocketConfigTests(unittest.TestCase):
             with self.subTest(domain=domain):
                 self.assertEqual(self.domain_policy(domain), "PROXY")
 
+    def test_apple_maps_cn_and_cdn_precedence(self):
+        ai_apple = self.rules.index(
+            "RULE-SET,https://raw.githubusercontent.com/ZureTz/ACL4SSR/master/"
+            "Clash/Ruleset/AppleIntelligence.list,PROXY"
+        )
+        apns = self.rules.index(
+            "RULE-SET,https://raw.githubusercontent.com/ZureTz/ACL4SSR/master/"
+            "Clash/AppleAPNs.list,PROXY"
+        )
+        apple_supplement = self.rules.index(
+            "RULE-SET,https://raw.githubusercontent.com/ZureTz/ACL4SSR/master/"
+            "Clash/Ruleset/AppleSupplement.list,PROXY"
+        )
+        microsoft = self.rules.index(
+            "RULE-SET,https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/"
+            "Clash/Microsoft.list,DIRECT"
+        )
+        china = self.rules.index(
+            "RULE-SET,https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/"
+            "Clash/ChinaDomain.list,DIRECT"
+        )
+        self.assertLess(ai_apple, apns)
+        self.assertLess(apns, apple_supplement)
+        self.assertLess(apple_supplement, microsoft)
+        self.assertLess(apple_supplement, china)
+
+        for domain in ("gspe1-ssl.ls.apple.com", "gspe1-ssl.ls.apple.cn",
+                       "gspe1-ssl.ls-apple.com.akadns.net",
+                       "gspe1-ssl.ls.apple.com.edgekey.net",
+                       "gspe1-ssl.ls.apple.com.edgesuite.net",
+                       "api.smoot.apple.cn", "configuration.ls.apple.cn",
+                       "gspe35-ssl.ls.apple.cn", "gspe19-cn-ssl.ls.apple.cn",
+                       "gsp-ssl.ls.apple.cn", "maps.apple.cn", "apple-dns.cn",
+                       "apple-cloudkit.cn", "apple-mapkit.cn", "cdn-apple.cn",
+                       "gs-loc-new.ls-apple.com.akadns.net",
+                       "apple.com.akadns.net", "icloud.com.akadns.net",
+                       "gspe19-ssl.ls.apple.com.edgekey.net",
+                       "ls-apple.com.edgesuite.net",
+                       "courier.push-apple.com.akadns.net",
+                       "push.apple.com.edgekey.net"):
+            with self.subTest(domain=domain):
+                self.assertEqual(self.domain_policy(domain), "PROXY")
+
+        for domain in ("icloud.com.cn", "gateway.icloud.com.cn",
+                       "microsoft.com.akadns.net", "office.com.edgesuite.net",
+                       "dispatcher.is.autonavi.com", "restapi.amap.com",
+                       "example.cn"):
+            with self.subTest(domain=domain):
+                self.assertEqual(self.domain_policy(domain), "DIRECT")
+
     def test_steam_cn_stays_direct_before_steam(self):
         for domain in ("dl.steam.clngaa.com", "cdn.steamcontent.com",
                        "cm.steampowered.com", "steamserver.net"):

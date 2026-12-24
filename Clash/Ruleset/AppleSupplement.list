@@ -1,0 +1,20 @@
+# 内容：Apple 域名与专属 CDN 补充（含 .cn 与 Akamai 后缀）
+# 数量：12条
+# 应在 Apple 智能 / APNs 之后、微软（含 akadns.net / edgesuite.net）与国内 .cn 规则之前匹配。
+# icloud.com.cn 仍在 UnBan.list 中优先直连，不受本列表影响。
+
+# Apple .cn 域名（含地图与定位服务 ls.apple.cn 等，避免回落到 ChinaDomain 的 DOMAIN-SUFFIX,cn 直连）
+DOMAIN-SUFFIX,apple.cn
+DOMAIN-SUFFIX,apple-dns.cn
+DOMAIN-SUFFIX,apple-cloudkit.cn
+DOMAIN-SUFFIX,apple-mapkit.cn
+DOMAIN-SUFFIX,cdn-apple.cn
+
+# Apple 专属 Akamai / CDN 后缀（避免被 Microsoft.list 的 akadns.net / edgesuite.net 抢先直连）
+DOMAIN-SUFFIX,apple.com.akadns.net
+DOMAIN-SUFFIX,ls-apple.com.akadns.net
+DOMAIN-SUFFIX,icloud.com.akadns.net
+DOMAIN-SUFFIX,apple.com.edgekey.net
+DOMAIN-SUFFIX,ls-apple.com.edgekey.net
+DOMAIN-SUFFIX,apple.com.edgesuite.net
+DOMAIN-SUFFIX,ls-apple.com.edgesuite.net

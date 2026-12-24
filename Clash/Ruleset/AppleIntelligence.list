@@ -1,6 +1,6 @@
 # 内容：Apple 智能、Siri 与搜索
-# 核对日期：2026-11-10
-# 数量：11条（不含注释候选）
+# 核对日期：2026-12-24
+# 数量：16条（不含注释候选）
 # 官方基础：https://support.apple.com/en-us/101555
 # 社区补充：https://github.com/ddgksf2013/Filter/blob/master/AppleIntelligence.list
 # 交叉核对：https://github.com/v2fly/domain-list-community/blob/master/data/apple-intelligence
@@ -9,7 +9,7 @@
 # 论坛参考：https://linux.do/t/topic/2177833
 # 论坛参考：https://www.nodeseek.com/post-470569-1
 # 论坛参考：https://v2ex.com/t/1254528
-# 应在 Apple APNs IP 规则及通用 Apple 规则之前匹配。
+# 应在微软泛 CDN（akadns.net / edgesuite.net）、Apple APNs 及通用 Apple 规则之前匹配。
 # 社区补充不是 Apple 官方必需清单；尚未在用户设备上验证。
 
 # Siri 与听写
@@ -18,6 +18,7 @@ DOMAIN-SUFFIX,guzzoni.apple.com
 DOMAIN-SUFFIX,api-siri-prod.apple.com
 # 搜索：同时影响 Spotlight、Safari、News 等服务
 DOMAIN-SUFFIX,smoot.apple.com
+DOMAIN-SUFFIX,smoot.apple.cn
 # 私有云计算（Private Cloud Compute）
 DOMAIN-SUFFIX,apple-relay.cloudflare.com
 DOMAIN-SUFFIX,apple-relay.fastly-edge.com
@@ -30,6 +31,10 @@ DOMAIN-SUFFIX,apple-relay.akamaized.net
 # 地区检测：也可能影响地图、eSIM、Apple Watch 及 Wi-Fi Calling 的地区判断
 # https://github.com/v2fly/domain-list-community/issues/2928
 DOMAIN-SUFFIX,gspe1-ssl.ls.apple.com
+DOMAIN-SUFFIX,gspe1-ssl.ls.apple.cn
+DOMAIN-SUFFIX,gspe1-ssl.ls-apple.com.akadns.net
+DOMAIN-SUFFIX,gspe1-ssl.ls.apple.com.edgekey.net
+DOMAIN-SUFFIX,gspe1-ssl.ls.apple.com.edgesuite.net
 # 兼容性补充：共享 CloudKit 网关，也承载 XProtect 更新和语音控制资源
 # ddgksf2013 与 Linux.do 收录；Accademia 则默认注释此项
 DOMAIN-SUFFIX,gateway.icloud.com

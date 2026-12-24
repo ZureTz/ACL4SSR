@@ -32,7 +32,7 @@
 3. 为使 APNs 流量进入隧道，在“设置 → 隧道”中开启“包括 APNs”；若不可选，按当前版本界面先启用“包括所有网络”。配置为仍支持旧选项的版本设置了 `bypass-system = false`。仅添加 APNs 代理规则不能保证系统推送已经进入隧道。
 4. 重新连接，在连接记录中确认苹果 / APNs / 游戏命中 `PROXY`、SteamCN 命中 `DIRECT`。已有模块可能覆盖本配置，排查时一并检查。
 
-`icloud.com.cn` 及其子域名在 `Clash/UnBan.list` 中优先直连，早于通用 Apple 规则；Online Full 的 Clash 订阅和此 Shadowrocket 配置均包含此例外。`icloud.com` 和其他苹果服务保持原分流。更新订阅/配置后新连接生效，旧配置不会自动改写。
+`icloud.com.cn` 及其子域名在 `Clash/UnBan.list` 中优先直连，早于通用 Apple 规则；Online Full 的 Clash 订阅和此 Shadowrocket 配置均包含此例外。`Clash/Ruleset/AppleSupplement.list` 补充了 `apple.cn`（含 `ls.apple.cn`）、`apple-dns.cn` 等 `.cn` 域名以及 Apple 专属 Akamai/CDN 后缀，并置于微软泛 CDN 规则（`akadns.net` / `edgesuite.net`）和国内 `.cn` 规则之前，避免地图与定位服务回落直连；`gspe1-ssl.ls.apple.com` 与 `gspe1-ssl.ls.apple.cn` 仍由 `🍎 苹果智能` 优先匹配。更新订阅/配置后新连接生效，旧配置不会自动改写。
 
 SteamCN 的直连范围沿用原列表，包括 `steamcontent.com`、`steamusercontent.com`、`steamserver.net` 等，并不只限于下载。其他 Steam 流量走代理；流媒体地区访问能力仍取决于节点出口。
 
